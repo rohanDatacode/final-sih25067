@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="mapBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3a8a;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#0f766e;stop-opacity:0.2" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="1000" fill="#0f172a"/>
+
+  <!-- India mainland outline -->
+  <path d="M 350 120
+           L 380 115 L 410 120 L 435 130 L 455 145 L 470 165 L 485 190 L 495 220
+           L 500 250 L 502 280 L 503 310 L 502 340 L 500 370 L 495 400 L 488 430
+           L 478 460 L 465 490 L 450 520 L 432 545 L 412 568 L 390 588 L 368 602
+           L 345 610 L 322 612 L 300 610 L 278 602 L 258 590 L 240 575 L 225 558
+           L 212 538 L 202 516 L 195 492 L 190 468 L 187 442 L 185 416 L 184 390
+           L 182 364 L 178 338 L 172 312 L 165 288 L 158 266 L 152 246 L 148 228
+           L 147 212 L 150 198 L 156 186 L 165 176 L 177 168 L 192 162 L 210 158
+           L 230 156 L 252 155 L 275 156 L 298 158 L 322 162 Z"
+        fill="url(#mapBg)"
+        stroke="#06b6d4"
+        stroke-width="3"
+        opacity="0.8"/>
+
+  <!-- Gujarat peninsula -->
+  <path d="M 147 212 L 138 225 L 132 240 L 130 256 L 132 272 L 138 286 L 147 298
+           L 158 306 L 170 308 L 180 304 L 186 295 L 188 284 L 186 273 L 180 262
+           L 172 252 L 162 244 L 152 238 Z"
+        fill="url(#mapBg)"
+        stroke="#06b6d4"
+        stroke-width="3"
+        opacity="0.8"/>
+
+  <!-- Tamil Nadu southern tip -->
+  <path d="M 322 612 L 312 625 L 308 642 L 310 660 L 318 675 L 330 685 L 344 688
+           L 356 684 L 365 674 L 368 660 L 366 646 L 358 632 L 345 622 Z"
+        fill="url(#mapBg)"
+        stroke="#06b6d4"
+        stroke-width="3"
+        opacity="0.8"/>
+
+  <!-- Northeast region -->
+  <path d="M 503 310 L 515 305 L 528 304 L 540 308 L 548 318 L 552 332 L 550 346
+           L 543 358 L 532 365 L 520 367 L 508 363 L 500 354 L 497 342 L 498 328 Z"
+        fill="url(#mapBg)"
+        stroke="#06b6d4"
+        stroke-width="3"
+        opacity="0.8"/>
+
+  <!-- Andaman & Nicobar Islands -->
+  <ellipse cx="620" cy="500" rx="10" ry="80"
+           fill="url(#mapBg)"
+           stroke="#06b6d4"
+           stroke-width="2"
+           opacity="0.7"/>
+  <ellipse cx="635" cy="650" rx="8" ry="60"
+           fill="url(#mapBg)"
+           stroke="#06b6d4"
+           stroke-width="2"
+           opacity="0.7"/>
+
+  <!-- Lakshadweep Islands -->
+  <circle cx="165" cy="580" r="4" fill="url(#mapBg)" stroke="#06b6d4" stroke-width="1.5" opacity="0.7"/>
+  <circle cx="160" cy="595" r="3.5" fill="url(#mapBg)" stroke="#06b6d4" stroke-width="1.5" opacity="0.7"/>
+  <circle cx="172" cy="588" r="3" fill="url(#mapBg)" stroke="#06b6d4" stroke-width="1.5" opacity="0.7"/>
+  <circle cx="168" cy="605" r="2.5" fill="url(#mapBg)" stroke="#06b6d4" stroke-width="1.5" opacity="0.7"/>
+
+  <!-- State boundaries (subtle) -->
+  <g stroke="#06b6d4" stroke-width="0.8" opacity="0.2" stroke-dasharray="4,4">
+    <line x1="280" y1="250" x2="420" y2="300"/>
+    <line x1="250" y1="380" x2="460" y2="410"/>
+    <line x1="270" y1="500" x2="430" y2="500"/>
+    <line x1="300" y1="570" x2="400" y2="550"/>
+    <line x1="220" y1="320" x2="300" y2="360"/>
+    <line x1="350" y1="200" x2="420" y2="280"/>
+  </g>
+
+  <!-- Decorative glow effect -->
+  <circle cx="400" cy="400" r="300" fill="none" stroke="#06b6d4" stroke-width="1" opacity="0.1"/>
+  <circle cx="400" cy="400" r="350" fill="none" stroke="#14b8a6" stroke-width="0.5" opacity="0.05"/>
+
+  <!-- Grid overlay (very subtle) -->
+  <g stroke="#ffffff" stroke-width="0.3" opacity="0.03">
+    <line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="0" y1="400" x2="800" y2="400"/>
+    <line x1="0" y1="600" x2="800" y2="600"/>
+    <line x1="0" y1="800" x2="800" y2="800"/>
+    <line x1="200" y1="0" x2="200" y2="1000"/>
+    <line x1="400" y1="0" x2="400" y2="1000"/>
+    <line x1="600" y1="0" x2="600" y2="1000"/>
+  </g>
+
+  <!-- Label: INDIA -->
+  <text x="400" y="850" font-family="Arial, sans-serif" font-size="24" font-weight="bold"
+        text-anchor="middle" fill="#06b6d4" opacity="0.3">
+    INDIA
+  </text>
+</svg>

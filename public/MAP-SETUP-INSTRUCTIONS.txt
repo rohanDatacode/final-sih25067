@@ -1,0 +1,38 @@
+============================================
+INDIA MAP IMAGE SETUP INSTRUCTIONS
+============================================
+
+To add your India map image:
+
+1. Place your India map image file in this 'public' folder
+2. Name it: india-map.png
+   (or india-map.jpg if it's a JPG)
+
+3. If using JPG, update the file path in:
+   src/pages/PollutionMap.tsx
+   Line 294: Change "/india-map.png" to "/india-map.jpg"
+
+RECOMMENDED IMAGE SPECIFICATIONS:
+- Format: PNG or JPG
+- Resolution: 1200x1400 pixels or higher
+- Aspect Ratio: Portrait orientation (India's shape)
+- Background: Transparent or white/light colored
+- Style: Political map, outline map, or satellite view
+
+WHERE TO FIND INDIA MAP IMAGES:
+- Google Images: Search "India map outline PNG"
+- Free resources: Wikimedia Commons, Flaticon, FreePik
+- Government sources: Survey of India
+- Map services: OpenStreetMap exports
+
+CURRENT SETUP:
+The application is configured to load: /india-map.png
+
+The hotspot markers are positioned using percentage coordinates
+that work with standard India map proportions. If your map has
+different proportions, you may need to adjust the mapX and mapY
+values in the locations array (PollutionMap.tsx, lines 30-210).
+
+TESTING:
+After adding your image, refresh the browser to see it load
+with the interactive pollution hotspots overlaid on top.
